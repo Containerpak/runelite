@@ -4,7 +4,7 @@
   "name": "RuneLite",
   "description": "Play Old School RuneScape with RuneLite.",
   "version": "2.8.0",
-  "image": "ghcr.io/containerpak/runelite@sha256:81a8c69be48b6df6093f822ee96931de5b7c5a42087565b5a28285779e5234e8",
+  "image": "ghcr.io/containerpak/runelite@sha256:1df8ddfcc30ffddb4aa29a04057fed5438c31ba0ae8dcbb440c856157b68f4f6",
   "binaries": [
     "/usr/bin/runelite"
   ],
